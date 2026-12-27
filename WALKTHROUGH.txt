@@ -1,0 +1,12 @@
+Walkthrough Video URL: <PASTE_YOUR_LOOM_OR_YOUTUBE_UNLISTED_LINK_HERE>
+
+---
+3-5 Minute Walkthrough Outline:
+1. Main User Flow (1 min):
+   - Open DocFlow web app, create a new document, rename it, apply Bold/Italic/Underline/Headings/Lists, and show Saved status + refresh persistence.
+2. File Upload (1 min):
+   - Import a .md or .docx file into a new editable document, and attach a reference file (.pdf/.png) to a document.
+3. Sharing & Access Control (1 min):
+   - Open Share modal, grant Bob "Can Edit" or Carol "View Only", switch users in the top-right bar to show "Shared with Me" badge and read-only lock for View Only.
+4. Architecture, Mobile & AI Workflow (1 min):
+   - Briefly show MySQL schema/persistence, React Native Expo app, and how AI sped up scaffolding while manual/live testing caught real bugs (VARCHAR(36) ID length, .docx ZIP validation, ShareModal flex overflow).
